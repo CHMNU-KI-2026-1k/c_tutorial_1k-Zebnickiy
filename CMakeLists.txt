@@ -1,4 +1,4 @@
-﻿# CMakeList.txt: файл проекта CMake верхнего уровня; проведите глобальную конфигурацию
+﻿# CMakeLists.txt: файл проекта CMake верхнего уровня; проведите глобальную конфигурацию
 # и включите сюда подпроекты.
 #
 cmake_minimum_required (VERSION 3.10)
@@ -26,4 +26,5 @@ if(MSVC)
 endif()
 
 # Включите подпроекты.
-add_subdirectory ("lab01") 
+add_subdirectory ("lab01")
+add_subdirectory ("lab02")

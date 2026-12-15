@@ -4,8 +4,7 @@
 #include "app.h"
 
 
-int main()
-{
+int main () {
     double a, b, x ;
 
     printf("enter a, b, x:");

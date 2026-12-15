@@ -1,7 +1,4 @@
-﻿# CMakeLists.txt: файл проекта CMake верхнего уровня; проведите глобальную конфигурацию
-# и включите сюда подпроекты.
-#
-cmake_minimum_required (VERSION 3.10)
+﻿cmake_minimum_required (VERSION 3.10)
 
 project ("c_1k_1s")
 
@@ -25,6 +22,6 @@ if(MSVC)
     add_compile_definitions(_USE_MATH_DEFINES)
 endif()
 
-# Включите подпроекты.
 add_subdirectory ("lab01")
 add_subdirectory ("lab02")
+add_subdirectory ("lab03")

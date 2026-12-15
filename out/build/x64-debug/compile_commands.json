@@ -1,0 +1,26 @@
+[
+{
+  "directory": "C:/Users/maxym/source/repos/c_1k_1s/out/build/x64-debug",
+  "command": "C:\\PROGRA~1\\MIB055~1\\18\\COMMUN~1\\VC\\Tools\\MSVC\\1451~1.362\\bin\\Hostx64\\x64\\cl.exe  /nologo -D_USE_MATH_DEFINES -IC:\\Users\\maxym\\source\\repos\\c_1k_1s\\lab01\\lab01.1\\include /DWIN32 /D_WINDOWS /W3 /MDd /Zi /Ob0 /Od /RTC1 -std:c17   /W4 /Folab01\\lab01.1\\CMakeFiles\\lab01.1.dir\\src\\main.c.obj /Fdlab01\\lab01.1\\CMakeFiles\\lab01.1.dir\\ /FS -c C:\\Users\\maxym\\source\\repos\\c_1k_1s\\lab01\\lab01.1\\src\\main.c",
+  "file": "C:/Users/maxym/source/repos/c_1k_1s/lab01/lab01.1/src/main.c",
+  "output": "C:/Users/maxym/source/repos/c_1k_1s/out/build/x64-debug/lab01/lab01.1/CMakeFiles/lab01.1.dir/src/main.c.obj"
+},
+{
+  "directory": "C:/Users/maxym/source/repos/c_1k_1s/out/build/x64-debug",
+  "command": "C:\\PROGRA~1\\MIB055~1\\18\\COMMUN~1\\VC\\Tools\\MSVC\\1451~1.362\\bin\\Hostx64\\x64\\cl.exe  /nologo -D_USE_MATH_DEFINES -IC:\\Users\\maxym\\source\\repos\\c_1k_1s\\lab01\\lab01.2\\include /DWIN32 /D_WINDOWS /W3 /MDd /Zi /Ob0 /Od /RTC1 -std:c17   /W4 /Folab01\\lab01.2\\CMakeFiles\\lab01.2.dir\\src\\main.c.obj /Fdlab01\\lab01.2\\CMakeFiles\\lab01.2.dir\\ /FS -c C:\\Users\\maxym\\source\\repos\\c_1k_1s\\lab01\\lab01.2\\src\\main.c",
+  "file": "C:/Users/maxym/source/repos/c_1k_1s/lab01/lab01.2/src/main.c",
+  "output": "C:/Users/maxym/source/repos/c_1k_1s/out/build/x64-debug/lab01/lab01.2/CMakeFiles/lab01.2.dir/src/main.c.obj"
+},
+{
+  "directory": "C:/Users/maxym/source/repos/c_1k_1s/out/build/x64-debug",
+  "command": "C:\\PROGRA~1\\MIB055~1\\18\\COMMUN~1\\VC\\Tools\\MSVC\\1451~1.362\\bin\\Hostx64\\x64\\cl.exe  /nologo -D_USE_MATH_DEFINES -IC:\\Users\\maxym\\source\\repos\\c_1k_1s\\lab01\\lab01.2\\include /DWIN32 /D_WINDOWS /W3 /MDd /Zi /Ob0 /Od /RTC1 -std:c17   /W4 /Folab01\\lab01.2\\CMakeFiles\\lab01.2.dir\\__\\__\\lab02\\lab02_1\\src\\main.c.obj /Fdlab01\\lab01.2\\CMakeFiles\\lab01.2.dir\\ /FS -c C:\\Users\\maxym\\source\\repos\\c_1k_1s\\lab02\\lab02_1\\src\\main.c",
+  "file": "C:/Users/maxym/source/repos/c_1k_1s/lab02/lab02_1/src/main.c",
+  "output": "C:/Users/maxym/source/repos/c_1k_1s/out/build/x64-debug/lab01/lab01.2/CMakeFiles/lab01.2.dir/__/__/lab02/lab02_1/src/main.c.obj"
+},
+{
+  "directory": "C:/Users/maxym/source/repos/c_1k_1s/out/build/x64-debug",
+  "command": "C:\\PROGRA~1\\MIB055~1\\18\\COMMUN~1\\VC\\Tools\\MSVC\\1451~1.362\\bin\\Hostx64\\x64\\cl.exe  /nologo -D_USE_MATH_DEFINES /DWIN32 /D_WINDOWS /W3 /MDd /Zi /Ob0 /Od /RTC1 -std:c17   /W4 /Folab02\\lab02_1\\CMakeFiles\\lab02.1.dir\\src\\main.c.obj /Fdlab02\\lab02_1\\CMakeFiles\\lab02.1.dir\\ /FS -c C:\\Users\\maxym\\source\\repos\\c_1k_1s\\lab02\\lab02_1\\src\\main.c",
+  "file": "C:/Users/maxym/source/repos/c_1k_1s/lab02/lab02_1/src/main.c",
+  "output": "C:/Users/maxym/source/repos/c_1k_1s/out/build/x64-debug/lab02/lab02_1/CMakeFiles/lab02.1.dir/src/main.c.obj"
+}
+]

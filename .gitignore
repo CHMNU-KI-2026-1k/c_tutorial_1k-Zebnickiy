@@ -35,3 +35,8 @@ vgcore.*
 .DS_Store
 Thumbs.db
 .vs/
+
+cmake-build-debug/
+out/
+.vs/
+.idea/

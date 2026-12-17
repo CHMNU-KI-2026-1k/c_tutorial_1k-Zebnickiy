@@ -1,0 +1,6 @@
+Ivanenko;Spartak;11.200000
+Bondar;Kolos;11.200000
+Petrenko;Dynamo;12.500000
+Shevchenko;Spartak;13.000000
+Koval;Dynamo;14.800000
+5

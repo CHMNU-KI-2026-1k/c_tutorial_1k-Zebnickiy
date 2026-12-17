@@ -1,0 +1,5 @@
+Petrenko;Dynamo;12.5
+Ivanenko;Spartak;11.2
+Koval;Dynamo;14.8
+Bondar;Kolos;11.2
+Shevchenko;Spartak;13
